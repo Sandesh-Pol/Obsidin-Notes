@@ -1,7 +1,7 @@
 
 # TCS NQT - Number Pattern Notes
 
-## Index
+## Index 
 
 1. [Palindrome Number](#1-palindrome-number)
 2. [Armstrong Number](#2-armstrong-number)
