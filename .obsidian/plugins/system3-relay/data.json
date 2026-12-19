@@ -1,0 +1,106 @@
+{
+  "release": {
+    "channel": "stable"
+  },
+  "sharedFolders": [
+    {
+      "path": "Team07",
+      "guid": "bce67617-6a9f-47cc-884c-646e2d7a8314",
+      "relay": "6c41106d-e0ee-4203-890d-4d1c02d81972",
+      "sync": {
+        "canvas": true,
+        "bases": true,
+        "images": true,
+        "audio": true,
+        "videos": true,
+        "pdfs": true,
+        "otherTypes": false
+      },
+      "remoteActivity": [
+        {
+          "guid": "ee0d0f6a-5fc9-4265-bd4e-628b0b77ce29",
+          "timestamp": 1797688087090
+        },
+        {
+          "guid": "640797b3-f159-433f-bf07-44dd1035f9d3",
+          "timestamp": 1797688034632
+        },
+        {
+          "guid": "705c54ff-5608-475a-a5eb-f947985bca01",
+          "timestamp": 1797687875877
+        },
+        {
+          "guid": "235dc691-fd34-47b4-a98e-1ce524eabfde",
+          "timestamp": 1797686699097
+        },
+        {
+          "guid": "54f30021-753e-402e-a056-59cc83bb92fa",
+          "timestamp": 1797681995517
+        },
+        {
+          "guid": "2265b164-21ac-484e-92d0-ec89045f7bce",
+          "timestamp": 1797614830660
+        }
+      ]
+    },
+    {
+      "path": "TEam32",
+      "guid": "b5a82531-72c2-40f8-bc96-49d18cc1daf2",
+      "relay": "f0a420cc-7796-4c59-8c3c-d573ff18c84e",
+      "sync": {
+        "canvas": true,
+        "bases": true,
+        "images": true,
+        "audio": true,
+        "videos": true,
+        "pdfs": true,
+        "otherTypes": false
+      },
+      "remoteActivity": [
+        {
+          "guid": "e5962dae-3370-411c-8c43-058f57b7a43b",
+          "timestamp": 1797686675600
+        },
+        {
+          "guid": "5411f2d3-af74-4d0e-86b9-c14bb9ff818f",
+          "timestamp": 1797686469782
+        },
+        {
+          "guid": "eeab89f0-1ccb-46eb-b766-34163a06849d",
+          "timestamp": 1797686341722
+        }
+      ]
+    }
+  ],
+  "endpoints": {},
+  "enableStreamingDownloads": true,
+  "enableStreamingUploads": true,
+  "enableAttachmentSizeLimit": true,
+  "enableDocumentStatus": false,
+  "enableNewLinkFormat": false,
+  "enableDiffLinkStatus": false,
+  "enableDiscordLogin": false,
+  "enableDeviceManagement": true,
+  "enableResourceMeter": false,
+  "enableDeltaLogging": false,
+  "enableNativeNetworking": false,
+  "enableBackupNetworkProbe": true,
+  "enableNetworkLogging": false,
+  "enableVerifyUploads": false,
+  "enableHSMRecording": false,
+  "enableHSMResourceContracts": false,
+  "enableFolderIdbMigration": false,
+  "enableMetadataHealthNotice": true,
+  "enableNoteStateInspector": false,
+  "enableSavingFlagPolyfill": true,
+  "enableFrontmatterDuplicateRecovery": false,
+  "enableSingleUserHistory": true,
+  "enableStreamerMode": false,
+  "enableCanvasPresence": true,
+  "enableReaderRole": true,
+  "enableRelayReaderRole": false,
+  "debugging": false,
+  "login": {
+    "provider": "github"
+  }
+}
