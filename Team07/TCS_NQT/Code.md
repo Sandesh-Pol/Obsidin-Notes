@@ -1,12 +1,14 @@
-
 # TCS NQT - Number Pattern Notes
 
-## Index 
+## Index
 
 1. [Palindrome Number](#1-palindrome-number)
 2. [Armstrong Number](#2-armstrong-number)
 3. [Strong Number](#3-strong-number)
 4. [Perfect Number](#4-perfect-number)
+5. [Harshad Number](#5-harshad-number)
+6. [Replace Zeros With Ones](#6-replace-zeros-with-ones)
+7. [Digit Sum](#7-digit-sum)
 
 ---
 
@@ -154,3 +156,88 @@ print(check_perfact(28))
 - Only iterate `i` up to `√num`, and add both `i` and `num // i` as divisor pairs
 - Guard against perfect squares (`num != num // i`) so a divisor isn't added twice
 - Start `total = 1` (1 is always a proper divisor), skip `num <= 1` early
+
+---
+
+## 5. Harshad Number
+
+**Problem Name:** Check if a number is a Harshad (Niven) Number
+
+**Pattern Name:** Digit Sum Divisibility (Number divisible by sum of its digits)
+
+**Code:**
+```python
+def harshad_number(n):
+    num = n
+    sum = 0
+
+    while num > 0:
+        sum += num % 10
+        num//= 10
+
+    if n % sum == 0:
+        return True
+    else:
+        return False
+
+print(harshad_number(21))
+```
+
+**Time Complexity:** O(d) where d = number of digits
+
+**Trick:**
+- Harshad number = number divisible by the sum of its digits
+- Example: 21 → 2 + 1 = 3, and 21 % 3 == 0 ✓
+- Extract digits with `% 10` and sum them, then check `n % sum == 0`
+- Note: after the digit loop `num` becomes 0, so the divisibility check must use the original `n`, not `num`
+
+---
+
+## 6. Replace Zeros With Ones
+
+**Problem Name:** Replace every digit `0` in a number with `1`
+
+**Pattern Name:** String Manipulation (Convert → Replace → Convert back)
+
+**Code:**
+```python
+class Solution:
+    def replaceZerosWithOnes(self, N: int) -> int:
+        return int(str(N).replace('0','1'))
+```
+
+**Time Complexity:** O(d) where d = number of digits
+
+**Trick:**
+- Convert the number to a string, replace `'0'` with `'1'`, then convert back to `int`
+- Example: 10203 → 11213 ✓
+- One-liner instead of looping through digits
+
+---
+
+## 7. Digit Sum
+
+**Problem Name:** Repeated digit sum until a single digit remains (Digital Root)
+
+**Pattern Name:** Digital Root (Repeated Reduction)
+
+**Code:**
+```python
+def digit_sum(num):
+    while num >= 10:
+        digit_sum = 0
+        while num > 0:
+            digit_sum += num % 10
+            num //= 10
+        num = digit_sum
+    return num
+
+print(digit_sum(126219))
+```
+
+**Time Complexity:** O(d²) worst case (each pass strips digits and the number shrinks)
+
+**Trick:**
+- Keep summing the digits until `num < 10` — the result is the digital root
+- Example: 126219 → 1+2+6+2+1+9 = 21 → 2+1 = 3 ✓
+- Shortcut formula for `n > 0`: `1 + (n - 1) % 9` (and `0` stays `0`)
