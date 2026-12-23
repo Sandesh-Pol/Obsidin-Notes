@@ -1,4 +1,6 @@
 {
   "showRibbon": true,
-  "cssTheme": "Ametrine"
+  "cssTheme": "Retro Relay",
+  "monospaceFontFamily": "Comfortaa,Inter,Times New Roman,Cantarell",
+  "baseFontSizeAction": true
 }

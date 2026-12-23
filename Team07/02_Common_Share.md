@@ -16,7 +16,12 @@ Python One Shot: https://cs50.harvard.edu/python/
 
 --- 
 
+100 Days of Machine Learning by CampusX: https://youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH&si=lCes7Dt50atwRLB5
 
+___
 
+Preparing for TCS NQT 2027
+https://youtu.be/V8-rgDKgP-E?si=EG6hSOKLpCZy5Zhv
 
+---
 

@@ -8,49 +8,23 @@
         "type": "tabs",
         "children": [
           {
-            "id": "5a0480050826d67a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Team07/02_Common_Share.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02_Common_Share"
-            }
-          },
-          {
-            "id": "72946d8eec2caf61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Team07/TCS_NQT/Code.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Code"
-            }
-          },
-          {
             "id": "c7d7fc81b65c6395",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Team07/TCS_NQT/Code.md",
+                "file": "Team07/Irfan.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Code"
+              "title": "Irfan"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -208,7 +182,7 @@
             }
           },
           {
-            "id": "656976597682bc27",
+            "id": "3dadd2752658601c",
             "type": "leaf",
             "state": {
               "type": "system3-sync-status",
@@ -239,26 +213,35 @@
   },
   "active": "c7d7fc81b65c6395",
   "lastOpenFiles": [
-    "Team07/01_NOTICEBOARD.md",
-    "Team07/Tushar.md",
+    "Team07/TCS_NQT/Syllabus.md",
+    "Team07/TCS_NQT/Resources.md",
+    "Team07/TCS_NQT/English Varbal Ability/Ordering of Words.md",
+    "Team07/TCS_NQT/English Varbal Ability",
+    "Team07/TCS_NQT/Aptitude/Number System — TCS NQT Revision Notes.md",
+    "Team07/TCS_NQT/Aptitude/Aptitude, Reasoning and Verbal Practice.md",
+    "Team07/AI Engineering/1. LLM Fundamentals.md",
+    "Team07/02_Common_Share.md",
     "Team07/Sandesh.md",
     "Team07/Irfan.md",
+    "Team07/01_NOTICEBOARD.md",
     "My Shudule.md",
-    "2026-12-20.md",
     "Team07/TCS_NQT/Code.md",
-    "Team07/TCS_NQT/Aptitude, Reasoning/Aptitude, Reasoning and Verbal Practice.md",
-    "Team07/TCS_NQT/Aptitude, Reasoning",
-    "Team07/02_Common_Share.md",
-    "Team07/TCS_NQT",
     "TEam32/Notes.md",
     "TEam32/GSOC/My Organizations@vedant27-lab.md",
+    "Team07/Tushar.md",
+    "Team07/DSA",
+    "Team07/DSA/Pattern Wise 120 Problems.md",
+    "Team07/DSA Pattern Wise 120 Questions",
+    "Team07/AI Engineering",
+    "2026-12-20.md",
+    "Team07/TCS_NQT/Aptitude",
+    "Team07/TCS_NQT",
     "TCS_NQT_CODE/Hello this is scarecrow.md",
     "TEam32/GSOC",
     "Untitled.base",
     "Hi this is ...........md",
     "TEAM32",
     "TEam32",
-    "Team07",
     "Welcome.md"
   ]
 }
