@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Team07/Irfan.md",
+                "file": "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Irfan"
+              "title": "04 Work & Time"
             }
           }
         ]
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Team07/TCS_NQT/Code.md",
+                "file": "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,7 +182,7 @@
             }
           },
           {
-            "id": "3dadd2752658601c",
+            "id": "9843a218ea78d801",
             "type": "leaf",
             "state": {
               "type": "system3-sync-status",
@@ -211,19 +211,22 @@
       "system3-relay:Relay": false
     }
   },
-  "active": "c7d7fc81b65c6395",
+  "active": "968d397a14283474",
   "lastOpenFiles": [
-    "Team07/TCS_NQT/Syllabus.md",
     "Team07/TCS_NQT/Resources.md",
+    "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
+    "Team07/TCS_NQT/English Varbal Ability/Ordering of Sentences (Para Jumbles).md",
     "Team07/TCS_NQT/English Varbal Ability/Ordering of Words.md",
-    "Team07/TCS_NQT/English Varbal Ability",
-    "Team07/TCS_NQT/Aptitude/Number System — TCS NQT Revision Notes.md",
-    "Team07/TCS_NQT/Aptitude/Aptitude, Reasoning and Verbal Practice.md",
+    "Team07/TCS_NQT/Aptitude/03HCF & LCM.md",
+    "Team07/Irfan.md",
+    "Team07/TCS_NQT/Syllabus.md",
+    "Team07/TCS_NQT/Aptitude/02Number System — TCS NQT Revision Notes.md",
+    "Team07/TCS_NQT/Aptitude/01Speed, Time and Distance.md",
     "Team07/AI Engineering/1. LLM Fundamentals.md",
+    "Team07/01_NOTICEBOARD.md",
+    "Team07/TCS_NQT/English Varbal Ability",
     "Team07/02_Common_Share.md",
     "Team07/Sandesh.md",
-    "Team07/Irfan.md",
-    "Team07/01_NOTICEBOARD.md",
     "My Shudule.md",
     "Team07/TCS_NQT/Code.md",
     "TEam32/Notes.md",

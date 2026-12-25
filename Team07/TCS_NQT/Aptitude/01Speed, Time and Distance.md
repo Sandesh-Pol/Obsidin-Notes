@@ -1,4 +1,4 @@
-# Speed, Time and Distance
+
 
 **Quantitative Aptitude | TCS NQT & Banking Exams | Study Notes**
 
