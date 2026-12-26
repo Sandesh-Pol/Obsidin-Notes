@@ -136,9 +136,7 @@ A completes 3/8 of a job in 9 days. How long will the whole job take?
 
 **Identify:** A alone takes a days, B alone takes b days. Both work throughout.
 
-\[
-T=\frac{ab}{a+b}
-\]
+$$T=\frac{ab}{a+b}$$
 
 ### Solved example
 
@@ -156,9 +154,7 @@ A takes 15 days and B takes 20 days. How long together?
 
 ## Pattern 3 — Three or more workers together
 
-\[
-T=\frac{1}{\frac1a+\frac1b+\frac1c}
-\]
+$$T=\frac{1}{\frac1a+\frac1b+\frac1c}$$
 
 For three workers, the equivalent formula is abc/(ab + bc + ca), but LCM is usually easier.
 
@@ -179,9 +175,8 @@ A, B and C complete a task alone in 12, 18 and 36 days.
 
 **Identify:** A alone takes a days, and A+B together take t days.
 
-\[
-R_B=\frac1t-\frac1a,\qquad T_B=\frac{at}{a-t}
-\]
+$$R_B=\frac1t-\frac1a,\qquad T_B=\frac{at}{a-t}$$
+
 
 This formula assumes positive rates and t < a.
 
@@ -212,9 +207,7 @@ A takes 12 days, B takes 18 days, and A+B+C take 5 days.
 
 If A+B finish in x days, B+C in y days, C+A in z days:
 
-\[
-R_{ABC}=\frac12\left(\frac1x+\frac1y+\frac1z\right)
-\]
+$$R_{ABC}=\frac12\left(\frac1x+\frac1y+\frac1z\right)$$
 
 Each worker appears twice in the sum of the pair rates.
 
@@ -313,9 +306,8 @@ A alone can finish in 12 days and B alone in 18 days. They start together, but B
 - A works for all 10 days, producing 30 units.
 - B must contribute the remaining 6 units.
 
-\[
-3(10)+2x=36 \Rightarrow x=3
-\]
+$$3(10)+2x=36 \Rightarrow x=3$$
+
 
 **Answer: B leaves after 3 days.**
 
@@ -338,9 +330,7 @@ A takes 15 days, B takes 30 days, and A begins first. The job finishes in 12 day
 
 For the same work:
 
-\[
-E_A:E_B=m:n \Rightarrow T_A:T_B=n:m
-\]
+$$E_A:E_B=m:n \Rightarrow T_A:T_B=n:m$$
 
 If times are in ratio p:q:r, efficiencies are in ratio 1/p : 1/q : 1/r. For three or more workers, take reciprocals, then simplify; do not merely reverse the order.
 
@@ -361,9 +351,8 @@ Efficiency of A:B is 3:2. B takes 30 days. Find A's time and combined time.
 
 If A is k times as efficient as B (k > 1) and finishes d days earlier:
 
-\[
-T_A=\frac{d}{k-1},\quad T_B=\frac{kd}{k-1}
-\]
+$$T_A=\frac{d}{k-1},\quad T_B=\frac{kd}{k-1}$$
+
 
 Their combined time = kd/[(k−1)(k+1)].
 
@@ -387,9 +376,7 @@ Together: work = 36 units; rate = 3 + 1 = 4.
 
 For the same work:
 
-\[
-\text{New time}=\frac{\text{Old time}}{\text{New rate multiplier}}
-\]
+$$text{New time}=\frac{\text{Old time}}{\text{New rate multiplier}}$$
 
 | Change | New time | Time change |
 |---|---|---|
@@ -437,9 +424,7 @@ A takes 20% less time than B. By what percentage is A more efficient?
 
 For identical workers doing the same work with equal daily hours:
 
-\[
-M_1D_1=M_2D_2
-\]
+$$M_1D_1=M_2D_2$$
 
 ### Solved example
 
@@ -492,13 +477,9 @@ M_1D_1=M_2D_2
 
 Let M = workers, D = working days, H = hours/day, E = output per worker per hour, W = work quantity.
 
-\[
-W=M\times D\times H\times E
-\]
+$$W=M\times D\times H\times E$$
 
-\[
-\frac{M_1D_1H_1E_1}{W_1}=\frac{M_2D_2H_2E_2}{W_2}
-\]
+$${M_1D_1H_1E_1}{W_1}=\frac{M_2D_2H_2E_2}{W_2}$$
 
 If efficiency is the same, cancel E.
 
@@ -506,10 +487,8 @@ If efficiency is the same, cancel E.
 
 18 workers, working 6 hours/day, produce 24 units in 8 days. How many days will 12 workers, working 9 hours/day, need to produce 36 units?
 
-\[
-D_2=8\times\frac{36}{24}\times\frac{18}{12}\times\frac69
-=12
-\]
+$$D_2=8\times\frac{36}{24}\times\frac{18}{12}\times\frac69
+=12$$
 
 **Answer: 12 days.**
 
@@ -534,9 +513,7 @@ When finding new days:
 
 Use the same principle as worker-hours.
 
-\[
-Q=M\times T\times\text{output per machine per hour}
-\]
+$$Q=M\times T\times\text{output per machine per hour}$$
 
 ### Solved example
 
@@ -591,9 +568,7 @@ If two combinations of different worker types complete the same work, write thei
 
 Let m and w be daily rates. Choose total work = 60 units.
 
-\[
-2m+3w=5,\qquad 3m+2w=6
-\]
+$$2m+3w=5,\qquad 3m+2w=6$$
 
 Add: 5m + 5w = 11, so m+w = 11/5.
 
@@ -609,9 +584,7 @@ Time = 60/(11/5) = **300/11 days**.
 
 For equal payment per unit of work:
 
-\[
-\text{Wage ratio}=E_A T_A:E_B T_B:E_C T_C
-\]
+$$text{Wage ratio}=E_A T_A:E_B T_B:E_C T_C$$
 
 If all work for the same duration, divide wages according to efficiencies. If rates are equal, divide according to working durations.
 
@@ -666,9 +639,7 @@ The same Time and Work model applies. Total work becomes tank capacity, and rate
 
 A person can build a wall in a days; another destroys it in b days.
 
-\[
-\text{Net rate}=\frac1a-\frac1b,\quad T=\frac{ab}{b-a}
-\]
+$$text{Net rate}=\frac1a-\frac1b,\quad T=\frac{ab}{b-a}$$
 
 This completion formula assumes b > a, constant rates, and a positive net rate.
 
@@ -1469,7 +1440,7 @@ $$9+10=19\text{ units/hour} $$
 Both now work 9 hours daily.
 
 $$19\times9=171\text{ units/day} $$
-### **Step 5: Calculate required days**
+**Step 5: Calculate required days**
 $$text{Days}=\frac{\text{Total Work}}{\text{Daily Efficiency}}$$
 $$frac{1440}{171}=\boxed{\frac{160}{19}\text{ days}}$$
 
@@ -1511,13 +1482,13 @@ $$
 208-104=104\text{ units}
 $$
 
-### Step 3: Calculate the new workforce
+Step 3: Calculate the new workforce
 
 $$
 26+12=38\text{ workers}
 $$
 
-### Step 4: Calculate additional time
+Step 4: Calculate additional time
 
 $$
 \text{Time}=\frac{\text{Remaining Work}}{\text{New Workers}}
@@ -1531,7 +1502,7 @@ $$
 
 ---
 
-## Super Shortcut (10 Seconds)
+Super Shortcut (10 Seconds)
 
 Workers and days are inversely proportional.
 
@@ -1550,15 +1521,15 @@ $$
 $$
 
 
-## General Shortcut Formulas
+General Shortcut Formulas
 
-### Pattern 1: Additional workers join
+Pattern 1: Additional workers join
 
 $$
 \boxed{\text{Additional Days}=\frac{M(D-d)}{M+x}}
 $$
 
-### Pattern 2: Some workers leave
+Pattern 2: Some workers leave
 
 $$
 \boxed{\text{Additional Days}=\frac{M(D-d)}{M-x}}
@@ -1577,9 +1548,17 @@ Using the productivity actually observed during those thirty days, how many **ad
 - **B.** 50 workers
 - **C.** 70 workers
 - **D.** 60 workers
+For the same amount of work:
+
+$$M_1 \times D_1 \times H_1=M_2 \times D_2 \times H_2$$
+
+Where:
+
+- \(M\) = Number of workers
+- \(D\) = Number of days
+- \(H\) = Working hours per day
 
 ---
-
 ### Q18.
 
 *Source: [2023-batch slot analysis, Day 2; Q12](https://prepinsta.com/tcs-nqt-all-slot-analysis-2023-day-2/).*
@@ -1593,16 +1572,35 @@ Determine the individual completion time of one woman.
 - **C.** 234 days
 - **D.** 223 days
 
+Take the LCM of 9 and 81.
+
+$$text{Total work}=\text{LCM}(9,81)=81\text{ units}$$
+
+**Step 2: Calculate daily efficiency**
+
+|Workers|Daily efficiency|
+|---|---|
+|12 women + 5 men|81 ÷ 9 = 9 units|
+|1 man|81 ÷ 81 = 1 unit|
+|5 men|5 × 1 = 5 units|
+|12 women|9 − 5 = 4 units|
+|1 woman|4 ÷ 12 = 1/3 unit|
+
+**Step 3: Calculate the time required by one woman**
+
+$$text{Time}=\frac{\text{Total work}}{\text{Efficiency}} 
+=\frac{81}{1/3}=\boxed{243\text{ days}}$$
+
 ---
 
 ### Q19.
 
 *Source: [2023-batch slot analysis, Day 4; Q14](https://prepinsta.com/tcs-nqt-all-slots-analysis-2023-day-4/).*
 
-| Team | Completion period |
-|---|---:|
-| 4 men + 6 women | 5 days |
-| 6 men + 4 women | 4 days |
+| Team            | Completion period |
+| --------------- | ----------------: |
+| 4 men + 6 women |            5 days |
+| 6 men + 4 women |            4 days |
 
 Calculate the completion time of a workforce containing four men and two women.
 
@@ -1610,6 +1608,42 @@ Calculate the completion time of a workforce containing four men and two women.
 - **B.** 10 1/2 days
 - **C.** 9 1/4 days
 - **D.** 6 1/4 days
+**Step 1: Calculate total work**
+
+$$text{Total work}=\text{LCM}(5,4)=20\text{ units}$$
+
+**Step 2: Form efficiency equations**
+
+Let \(M\) and \(W\) represent the daily efficiency of one man and one woman respectively.
+
+|Team|Days|Daily efficiency|
+|---|---|---|
+|4M + 6W|5|20 ÷ 5 = 4|
+|6M + 4W|4|20 ÷ 4 = 5|
+
+4M+6W=4 \quad ...(1) 
+6M+4W=5 \quad ...(2) 
+
+**Step 3: Solve the equations**
+
+Multiply equation (1) by 2 and equation (2) by 3.
+
+8M+12W=8
+18M+12W=15 
+
+Subtract:
+
+10M=7\Rightarrow M=0.7
+
+Substitute into equation (1):
+
+4(0.7)+6W=4
+W=0.2
+
+**Step 4: Calculate required time**
+
+4M+2W=4(0.7)+2(0.2)=3.2
+$$text{Time}=\frac{20}{3.2}=\boxed{6.25\text{ days}}$$
 
 ---
 
@@ -1640,7 +1674,23 @@ What amount belongs to C?
 - **B.** ₹271
 - **C.** ₹135
 - **D.** ₹216
+**Step 1: Assume total work = 1**
 
+Given:
+
+$$A+B=\frac{18}{23} $$
+$$B+C=\frac{7}{23}$$
+
+**Step 2: Calculate C's contribution**
+
+$$A+B+C=1$$
+$$C=1-\frac{18}{23}$$
+$$C=\frac{5}{23}$$
+
+**Step 3: Calculate C's payment**
+
+$$C=\frac{5}{23}\times621 $$
+$$=5\times27=\boxed{₹135}$$
 ---
 
 ### Q22.
@@ -1670,7 +1720,20 @@ Calculate the full construction time, in hours and minutes.
 - **B.** 26 h 46 min
 - **C.** 25 h 6 min
 - **D.** 24 h 16 min
+For construction and destruction problems where the demolisher leaves before completion:
 
+$$text{Total time}=C+\frac{t\times C}{D}$$
+
+Where:
+
+- C = Construction time alone
+- D= Destruction time alone
+- t = Duration of simultaneous work
+    
+Substitute directly:
+
+$$=16+\frac{24\times16}{40}$$
+$$=16+9.6=25.6\text{ hours}$$$$boxed{25\text{ h }36\text{ min}}$$
 ---
 
 ### Q24.
@@ -1690,6 +1753,40 @@ Starting from an empty tank, all three are opened simultaneously. Find the exact
 - **C.** 9 hours (9 h rounded)
 - **D.** 100/13 hours (8 h rounded)
 
+Pipes and Cisterns: Simultaneous Filling and Emptying
+
+**Pipe A (Inlet):**
+$$\text{Time}_A = 6 \times \frac{5}{2} = 15\text{ hours}$$
+
+**Pipe B (Inlet):**
+$$\text{Time}_B = 4.5 \times \frac{8}{3} = \frac{9}{2} \times \frac{8}{3} = 12\text{ hours}$$
+ **Pipe C (Outlet):**
+$$\text{Time}_C = 10 \times \frac{5}{1} = 50\text{ hours}$$
+
+
+Take the LCM of $15$, $12$, and $50$ as the total tank capacity:
+$$\text{Total Capacity} = \text{LCM}(15, 12, 50) = 300\text{ units}$$
+
+Calculate the hourly efficiency of each pipe:
+$$\text{Efficiency}_A = +\frac{300}{15} = +20\text{ units/hour}$$
+
+$$\text{Efficiency}_B = +\frac{300}{12} = +25\text{ units/hour}$$
+
+$$\text{Efficiency}_C = -\frac{300}{50} = -6\text{ units/hour}$$
+
+Find the combined net efficiency when all three pipes are open:
+$$\text{Net Efficiency} = 20 + 25 - 6 = 39\text{ units/hour}$$
+
+Total Time to Fill the Tank
+
+Divide the total capacity by the net hourly efficiency:
+$$\text{Total Time} = \frac{300}{39} = \frac{100}{13}\text{ hours}$$
+
+Convert to a decimal to identify the nearest whole hour:
+$$\frac{100}{13} \approx 7.69\text{ hours} \rightarrow 8\text{ hours (rounded)}$$
+
+$$\boxed{\frac{100}{13}\text{ hours } (8\text{ h rounded})}$$
+
 ---
 
 ### Q25.
@@ -1704,6 +1801,34 @@ At what clock time should A stop running so the tank finishes filling at the end
 - **B.** 5:12 AM
 - **C.** 5:16 AM
 - **D.** 5:05 AM
+
+1. Total Capacity & Individual Efficiencies (LCM Method)
+
+2. Take the LCM of $40$ and $60$ as the total tank capacity:
+$$\text{Total Capacity} = \text{LCM}(40, 60) = 120\text{ units}$$
+
+2. Calculate the per-minute filling rate of each tap:
+$$\text{Efficiency}_A = \frac{120}{40} = 3\text{ units/minute}$$
+
+$$\text{Efficiency}_B = \frac{120}{60} = 2\text{ units/minute}$$
+
+2. Work Done by Tap B & Remaining Work for Tap A
+
+3. Tap B remains open for the entire $36\text{ minutes}$:
+$$\text{Work}_B = 2 \times 36 = 72\text{ units}$$
+
+2. Calculate the remaining capacity filled by Tap A:
+$$\text{Work}_A = 120 - 72 = 48\text{ units}$$
+
+3. Find the duration Tap A must remain open:
+$$\text{Time}_A = \frac{48}{3} = 16\text{ minutes}$$
+
+3. Clock Time When Tap A Stops
+
+4. Add Tap A's active duration ($16\text{ minutes}$) to the starting time ($5:00\text{ AM}$):
+$$\text{Stop Time}_A = 5:00\text{ AM} + 16\text{ minutes} = 5:16\text{ AM}$$
+
+$$\boxed{5:16\text{ AM}}$$
 
 ---
 
@@ -1722,7 +1847,33 @@ Calculate the percentage of total tank capacity supplied by A.
 - **C.** 75%
 - **D.** 52%
 
----
+ Take the LCM of $10$, $20$, and $25$ as the total tank capacity:
+$$\text{Total Capacity} = \text{LCM}(10, 20, 25) = 100\text{ units}$$
+
+Calculate the hourly filling rate of each pipe:
+$$\text{Efficiency}_A = \frac{100}{10} = 10\text{ units/hour}$$
+
+$$\text{Efficiency}_B = \frac{100}{20} = 5\text{ units/hour}$$
+
+$$\text{Efficiency}_C = \frac{100}{25} = 4\text{ units/hour}$$
+
+Water Supplied by Pipes B and C
+
+1. **Pipe C** runs from $t = 0$ to $t = 2\text{ hours}$ ($2\text{ hours}$ total):
+$$\text{Work}_C = 4 \times 2 = 8\text{ units}$$
+
+2. **Pipe B** runs from $t = 0$ to $t = 4\text{ hours}$ ($4\text{ hours}$ total):
+$$\text{Work}_B = 5 \times 4 = 20\text{ units}$$
+
+3. Percentage Supplied by Pipe A
+
+4. Subtract the work done by B and C from the total capacity ($100\text{ units}$) to find the amount supplied by A:
+$$\text{Work}_A = 100 - (20 + 8) = 72\text{ units}$$
+
+2. Express Pipe A's contribution as a percentage of the total tank capacity:
+$$\text{Percentage}_A = \left(\frac{72}{100}\right) \times 100\% = 72\%$$
+
+$$\boxed{72\%}$$
 
 ### Q27.
 
@@ -1741,8 +1892,44 @@ The tank starts empty. Only one pipe operates at a time, for one hour, following
 - **C.** 51 3/7 hours
 - **D.** 49 1/7 hours
 
----
+Take the LCM of $20$, $30$, and $40$ as the total tank capacity:
+$$\text{Total Capacity} = \text{LCM}(20, 30, 40) = 120\text{ units}$$
+Calculate the hourly efficiency of each pipe:
+$$\text{Efficiency}_X = +\frac{120}{20} = +6\text{ units/hour}$$
+$$\text{Efficiency}_Y = +\frac{120}{30} = +4\text{ units/hour}$$
+$$\text{Efficiency}_Z = -\frac{120}{40} = -3\text{ units/hour}$$
 
+Net Work in One Complete Cycle (3 Hours)
+
+In one $3\text{-hour}$ cycle ($X \rightarrow Y \rightarrow Z$), the net water filled is:
+$$\text{Net Work per Cycle} = 6 + 4 - 3 = 7\text{ units in } 3\text{ hours}$$
+
+Since the tank stops as soon as it reaches $120\text{ units}$ (before outlet $Z$ opens again), subtract the combined positive filling of $X$ and $Y$ ($6 + 4 = 10\text{ units}$) from the total capacity:
+$$\text{Safe Threshold} = 120 - (6 + 4) = 110\text{ units}$$
+
+Find the smallest whole number of $3\text{-hour}$ cycles needed to reach at least $110\text{ units}$:
+$$\text{Cycles Needed} = \left\lceil \frac{110}{7} \right\rceil = \lceil 15.71 \rceil = 16\text{ cycles}$$
+
+Calculate the time elapsed and water filled after $16\text{ cycles}$:
+$$\text{Time for } 16\text{ cycles} = 16 \times 3 = 48\text{ hours}$$
+
+$$\text{Water Filled} = 16 \times 7 = 112\text{ units}$$
+
+Calculate the remaining capacity to fill:
+$$\text{Remaining Work} = 120 - 112 = 8\text{ units}$$
+
+Final Hours to Reach Full Capacity
+
+**49th Hour (Pipe $X$ operates):**
+$$\text{Work by } X = 6\text{ units} \quad (\text{Total} = 112 + 6 = 118\text{ units})$$
+$$\text{Remaining Work} = 120 - 118 = 2\text{ units}$$
+ **50th Hour (Pipe $Y$ operates):**
+$$\text{Time for } Y = \frac{\text{Remaining Work}}{\text{Efficiency}_Y} = \frac{2}{4} = \frac{1}{2}\text{ hour}$$
+
+Add all durations to find the exact time when the tank first reaches full capacity:
+$$\text{Total Time} = 48 + 1 + \frac{1}{2} = 49\frac{1}{2}\text{ hours}$$
+
+$$\boxed{49\frac{1}{2}\text{ hours}}$$
 ### Q28.
 
 *Source: [21 August 2023, slot 2; Q9 (also appears in 2023-batch Day 3 analysis)](https://www.scribd.com/document/1065253524/TCS-NQT-21-August-2023-Slot-2).*
@@ -1756,40 +1943,106 @@ Find the total duration, including any fractional final day.
 - **C.** 12 5/9 days
 - **D.** 13 2/3 days
 
+Take the LCM of $12$ and $16$ as the total work:
+$$\text{Total Work} = \text{LCM}(12, 16) = 48\text{ units}$$
+
+ Calculate the daily efficiency of each worker:
+$$\text{Efficiency}_{\text{Raju}} = \frac{48}{12} = 4\text{ units/day}$$
+
+$$\text{Efficiency}_{\text{Ramesh}} = \frac{48}{16} = 3\text{ units/day}$$
+
+Work Done in One Complete Cycle (2 Days)
+
+Since Raju works on Day 1 and Ramesh works on Day 2, the work completed in one $2\text{-day}$ cycle is:
+$$\text{Work per Cycle} = 4 + 3 = 7\text{ units in } 2\text{ days}$$
+
+Find the number of complete $2\text{-day}$ cycles needed to get close to $48\text{ units}$ without exceeding it:
+$$\text{Complete Cycles} = \left\lfloor \frac{48}{7} \right\rfloor = 6\text{ cycles}$$
+
+ Calculate the time elapsed and work completed after $6\text{ cycles}$:
+$$\text{Time for } 6\text{ cycles} = 6 \times 2 = 12\text{ days}$$
+
+$$\text{Work Completed} = 6 \times 7 = 42\text{ units}$$
+
+Calculate the remaining work:
+$$\text{Remaining Work} = 48 - 42 = 6\text{ units}$$
+
+Final Days to Complete the Work
+
+**13th Day (Raju's Turn):**
+$$\text{Work by Raju} = 4\text{ units} \quad (\text{Total} = 42 + 4 = 46\text{ units})$$
+$$\text{Remaining Work} = 48 - 46 = 2\text{ units}$$
+
+**14th Day (Ramesh's Turn):**
+$$\text{Time for Ramesh} = \frac{\text{Remaining Work}}{\text{Efficiency}_{\text{Ramesh}}} = \frac{2}{3}\text{ day}$$
+
+Add all durations to find the total time taken:
+$$\text{Total Duration} = 12 + 1 + \frac{2}{3} = 13\frac{2}{3}\text{ days}$$
+
+$$\boxed{13\frac{2}{3}\text{ days}}$$
+
+### Q29
+Problem 1: Combined Efficiency of Men, Women, and Boys
+
+**Men:**
+   * $6\text{ men}$ complete $\frac{1}{3}$ of the task in $12\text{ days}$:
+   $$\text{Time for } 6\text{ men (full task)} = 12 \times 3 = 36\text{ days}$$
+   * Halving the workers ($6 \rightarrow 3\text{ men}$) doubles the required time:
+   $$\text{Time for } 3\text{ men (full task)} = 36 \times 2 = 72\text{ days}$$
+**Women:**
+   * $4\text{ women}$ complete $\frac{1}{2}$ of the task in $27\text{ days}$:
+   $$\text{Time for } 4\text{ women (full task)} = 27 \times 2 = 54\text{ days}$$
+   * Halving the workers ($4 \rightarrow 2\text{ women}$) doubles the required time:
+   $$\text{Time for } 2\text{ women (full task)} = 54 \times 2 = 108\text{ days}$$
+
+3. **Boys:**
+   * $9\text{ boys}$ complete $\frac{3}{4}$ of the task in $54\text{ days}$:
+   $$\text{Time for } 9\text{ boys (full task)} = 54 \times \frac{4}{3} = 72\text{ days}$$
+   * Dividing the workers by three ($9 \rightarrow 3\text{ boys}$) triples the required time:
+   $$\text{Time for } 3\text{ boys (full task)} = 72 \times 3 = 216\text{ days}$$
+
+Total Work & Combined Efficiency (LCM Method)
+
+1. Take the LCM of $72$, $108$, and $216$ as the total work:
+$$\text{Total Work} = \text{LCM}(72, 108, 216) = 216\text{ units}$$
+
+2. Calculate the daily efficiency of each target subgroup:
+$$\text{Efficiency}_{3\text{ men}} = \frac{216}{72} = 3\text{ units/day}$$
+
+$$\text{Efficiency}_{2\text{ women}} = \frac{216}{108} = 2\text{ units/day}$$
+
+$$\text{Efficiency}_{3\text{ boys}} = \frac{216}{216} = 1\text{ unit/day}$$
+
+3. Find their combined daily efficiency:
+$$\text{Combined Efficiency} = 3 + 2 + 1 = 6\text{ units/day}$$
+
+Total Time Taken
+
+1. Divide the total work by the combined daily efficiency:
+$$\text{Total Time} = \frac{216}{6} = 36\text{ days}$$
+
+$$\boxed{36\text{ days}}$$
+
+### Q30
+Cistern Drainage Time with a Base Leak
+
+
+Take the LCM of $8$ and $10$ as the total cistern capacity:
+$$\text{Total Capacity} = \text{LCM}(8, 10) = 40\text{ units}$$
+
+Calculate the hourly efficiency of the inlet alone and the inlet with the leak:
+$$\text{Efficiency}_{\text{Inlet}} = +\frac{40}{8} = +5\text{ units/hour}$$
+
+$$\text{Efficiency}_{\text{Inlet + Leak}} = +\frac{40}{10} = +4\text{ units/hour}$$
+
 ---
+ Leak Efficiency & Drain Time
+Subtract the inlet efficiency from the net filling efficiency to find the leak's emptying rate:
+$$\text{Efficiency}_{\text{Leak}} = 4 - 5 = -1\text{ unit/hour}$$
 
-### Q29.
-
-*Source: [12 September 2021, slot 3 (FreshersNow label); Q14](https://files.freshersnow.com/wp-content/uploads/2023/01/TCS-NQT-12th-September-2021-Slot-3-Question-Paper.pdf#page=4).*
-
-| Team | Fraction of task completed | Days worked |
-|---|---:|---:|
-| 6 men | 1/3 | 12 |
-| 4 women | 1/2 | 27 |
-| 9 boys | 3/4 | 54 |
-
-Assuming a common constant rate within each category, how long would three men, two women and three boys collectively need to finish the entire task?
-
-- **A.** 30 days
-- **B.** 24 days
-- **C.** 36 days
-- **D.** 45 days
-
----
-
-### Q30.
-
-*Source: [undated previous-year question collection; Q17 (weaker provenance)](https://bharatnqt.com/tcs-nqt-numerical-ability-previous-year-questions/).*
-
-With no leakage, an inlet fills a cistern in eight hours. With a leak at its base, the actual filling period is ten hours.
-
-If the cistern starts completely full and the inlet is closed, how long would the leak take to drain it?
-
-- **A.** 24 hours
-- **B.** 40 hours
-- **C.** 32 hours
-- **D.** 36 hours
-
+Calculate the time required for the leak alone to empty a full $40\text{-unit}$ cistern:
+$$\text{Drain Time} = \frac{40}{1} = 40\text{ hours}$$
+$$\boxed{40\text{ hours}}$$
 ---
 
 # Answer key
