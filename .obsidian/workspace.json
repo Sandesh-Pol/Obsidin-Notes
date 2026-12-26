@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
-                "mode": "preview",
+                "file": "Team07/TCS_NQT/Aptitude/05 Pipes and Cisterns.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "04 Work & Time"
+              "title": "05 Pipes and Cisterns"
             }
           }
         ]
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
+                "file": "Team07/TCS_NQT/Aptitude/05 Pipes and Cisterns.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,15 +211,17 @@
       "system3-relay:Relay": false
     }
   },
-  "active": "c7d7fc81b65c6395",
+  "active": "968d397a14283474",
   "lastOpenFiles": [
+    "Team07/TCS_NQT/English Varbal Ability/03 Spotting Errors.md",
+    "Team07/TCS_NQT/English Varbal Ability/02 Ordering of Words.md",
+    "Team07/TCS_NQT/Aptitude/05 Pipes and Cisterns.md",
+    "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
     "Team07/TCS_NQT/Aptitude/03 HCF & LCM.md",
     "Team07/TCS_NQT/Aptitude/01 Speed, Time and Distance.md",
     "Team07/TCS_NQT/Aptitude/02 Number System — TCS NQT Revision Notes.md",
-    "Team07/TCS_NQT/Aptitude/04 Work & Time.md",
     "Team07/TCS_NQT/Resources.md",
-    "Team07/TCS_NQT/English Varbal Ability/Ordering of Sentences (Para Jumbles).md",
-    "Team07/TCS_NQT/English Varbal Ability/Ordering of Words.md",
+    "Team07/TCS_NQT/English Varbal Ability/01 Ordering of Sentences (Para Jumbles).md",
     "Team07/Irfan.md",
     "Team07/TCS_NQT/Syllabus.md",
     "Team07/AI Engineering/1. LLM Fundamentals.md",

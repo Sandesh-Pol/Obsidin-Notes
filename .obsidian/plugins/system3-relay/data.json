@@ -18,8 +18,16 @@
       },
       "remoteActivity": [
         {
+          "guid": "58fc8e67-a684-44d7-b3e1-9f0b1bd2228a",
+          "timestamp": 1798315921399
+        },
+        {
+          "guid": "a87fd38b-97f3-41a2-8e63-b62d101e84e3",
+          "timestamp": 1798287307638
+        },
+        {
           "guid": "0057687c-e99d-4e76-8dbc-75d0426cb039",
-          "timestamp": 1798261778805
+          "timestamp": 1798261928633
         },
         {
           "guid": "bb9c9f0a-3f43-494c-aad1-ce18a98ac37a",
@@ -96,20 +104,7 @@
         "pdfs": true,
         "otherTypes": false
       },
-      "remoteActivity": [
-        {
-          "guid": "e5962dae-3370-411c-8c43-058f57b7a43b",
-          "timestamp": 1797686675600
-        },
-        {
-          "guid": "5411f2d3-af74-4d0e-86b9-c14bb9ff818f",
-          "timestamp": 1797686469782
-        },
-        {
-          "guid": "eeab89f0-1ccb-46eb-b766-34163a06849d",
-          "timestamp": 1797686341722
-        }
-      ]
+      "remoteActivity": []
     }
   ],
   "endpoints": {},
