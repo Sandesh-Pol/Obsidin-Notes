@@ -1,12 +1,3 @@
-# Time and Work — TCS NQT 2027
-
-**Quantitative Aptitude | Pattern-wise notes, formulas, shortcuts and solved examples**
-
-**Scope:** Time and Work, Efficiency, Men–Days–Hours, Wages, Pipes and Cisterns, and related mixed problems.
-
-Prepared from the supplied study material and expanded with additional NQT-style question patterns. The examples and practice questions are for preparation, not claimed to be verified previous-year questions. The priority labels are study recommendations, not official TCS weightage predictions.
-
----
 
 ## 1. Pattern checklist
 
